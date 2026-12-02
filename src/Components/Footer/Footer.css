@@ -103,7 +103,6 @@
 
 /* phone screens */
 @media (max-width:480px) {
-    .footer-container {}
 
     .footer-links {
         padding: 0 3%;
